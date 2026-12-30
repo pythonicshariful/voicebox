@@ -614,6 +614,8 @@ def _get_non_qwen_tts_configs() -> list[ModelConfig]:
             size_mb=3300,
             supports_instruct=True,
             # Advertise only languages supported by the generation schema and picker.
+            # Bengali and Slovene are OmniVoice-only additions beyond the
+            # shared profile-language set.
             languages=[
                 "zh",
                 "en",
@@ -627,6 +629,7 @@ def _get_non_qwen_tts_configs() -> list[ModelConfig]:
                 "it",
                 "he",
                 "ar",
+                "bn",
                 "da",
                 "el",
                 "fi",

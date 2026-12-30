@@ -22,8 +22,10 @@ Two things set this engine apart from the rest of the roster:
     Qwen CustomVoice accepts. Anything outside it raises upstream.
 
 Languages: the 22 codes Voicebox already knows that OmniVoice also covers,
-plus Arabic via the ISO 639-3 code ``arb``. OmniVoice supports far more, but
-exposing them means widening the language enum across the API and frontend.
+plus Arabic via the ISO 639-3 code ``arb``, and Bengali (``bn``) and Slovene
+(``sl``) as OmniVoice-only generation options. OmniVoice supports far more,
+but exposing them means widening the language enum across the API and
+frontend.
 """
 
 import asyncio

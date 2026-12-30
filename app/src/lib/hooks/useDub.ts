@@ -136,6 +136,7 @@ export function jobCounts(job: DubJob | null | undefined): { done: number; total
 
 export const DUB_LANGUAGE_CODES = [
   'ar',
+  'bn',
   'cs',
   'da',
   'de',

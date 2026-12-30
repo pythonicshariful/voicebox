@@ -36,7 +36,11 @@ const PROFILE_LANGUAGES = {
 } as const;
 
 /** Languages available in the speech generation form. */
-export const ALL_LANGUAGES = { ...PROFILE_LANGUAGES, sl: 'Slovene' } as const;
+export const ALL_LANGUAGES = {
+  ...PROFILE_LANGUAGES,
+  bn: 'Bengali',
+  sl: 'Slovene',
+} as const;
 
 export type LanguageCode = keyof typeof ALL_LANGUAGES;
 
@@ -101,8 +105,11 @@ export const ENGINE_LANGUAGES: Record<string, readonly LanguageCode[]> = {
     'zh',
   ],
   // Only list languages that the generation form and schema accept.
+  // Bengali and Slovene are OmniVoice-only: the model covers 600+
+  // languages, but the other engines do not speak them.
   omnivoice: [
     'ar',
+    'bn',
     'da',
     'de',
     'el',

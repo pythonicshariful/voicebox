@@ -44,6 +44,7 @@ MKV_AUDIO_COPY_CODECS = MP4_AUDIO_COPY_CODECS | {"vorbis", "flac", "pcm_s16le", 
 # ISO 639-1 -> ISO 639-2/B, the form MP4 and Matroska language tags use.
 ISO639_2 = {
     "ar": "ara",
+    "bn": "ben",
     "cs": "cze",
     "da": "dan",
     "de": "ger",
